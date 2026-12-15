@@ -13,4 +13,6 @@ The ResNet&Baseline.ipynb is the jupyter notebook file that contains the self-bu
 
 The vgg.ipynb is the jupyter notebook file that contains image classification model using VGG as backbone.
 
+The vgg_combined_seeds.ipynb is the jupyter notebook file that trains the VGG model with both standard and medical pretraining three times, with seeds 0, 1 and 2.
+
 The vit_with_pretrain.ipynb is the jupyter notebook file that contains image classification model using visual transformer.
